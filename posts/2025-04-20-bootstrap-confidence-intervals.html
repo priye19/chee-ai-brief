@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bootstrap confidence intervals for small, skewed data, in 13 lines | CHEE AI Brief</title>
+<meta name="description" content="A 13-line program computes bootstrap confidence intervals on a free graphics processor. For small samples from a skewed population, they were more reliable than the classical t-intervals.">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,650&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true"></span>CHEE AI Brief</a>
+    <nav aria-label="Sections"><a href="../index.html">Home</a><a href="../guides.html" aria-current="page">AI guides</a><a href="../students.html">Students</a><a href="../newsletter.html">Newsletter</a><a href="../committee.html">Committee</a><a href="../feedback.html">Feedback</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+<article class="post">
+  <a class="back" href="../guides.html">AI guides and use cases</a>
+  <img class="post-banner" src="../assets/banners/2025-04-20-bootstrap-confidence-intervals.svg" alt="" width="1200" height="480">
+  <div class="meta"><span class="pill" style="--c:#2c6b3c">Tools and computing</span><span class="date">Apr 20, 2025</span></div>
+  <h1>Bootstrap confidence intervals for small, skewed data, in 13 lines</h1>
+  <p class="byline">From Carlos Co</p>
+  <div class="prose"><p>The bootstrap estimates a confidence interval by resampling the data many times, without assuming that the data are normally distributed. Carlos Co's 13-line program does this with JAX, Google's AI framework, on a free graphics processor in Google Colab.</p>
+<p>He tested it on samples of 10 values drawn from a skewed (exponential) population. The bootstrap 95% confidence intervals contained the true value 95% of the time, while the classical t-distribution intervals contained it only 89% of the time, so for small, skewed data sets the classical method is less reliable than it claims. The whole test took about 30 seconds. His point is that AI frameworks are useful for ordinary engineering calculations, not only for AI.</p></div>
+  <div class="try"><h2>Try this</h2><p>Open the notebook, switch its runtime to the free T4 graphics processor, and consider the method for confidence intervals on small data sets in laboratory courses.</p></div>
+  <div class="links"><h2>Links</h2><ul><li><a href="https://colab.research.google.com/drive/1ubUhjdUapBkLzWvCAdgy6I0zWHZy-zn9?usp=sharing" rel="noopener">Bootstrap notebook in Google Colab</a></li></ul></div>
+</article>
+<section class="more"><h2>More on tools and computing</h2><div class="grid"><article class="card" data-topic="tools" data-search="three-dimensional fluid flow, solved live in a web browser a web page by carlos co solves the three-dimensional navier-stokes equations live in a phone or computer browser, with two numerical methods side by side. it can serve as a live demonstration in a fluid mechanics lecture. tools and computing  carlos co">
+  <a class="cover" href="../posts/2026-10-26-navier-stokes-in-the-browser.html" tabindex="-1" aria-hidden="true"><img src="../assets/banners/2026-10-26-navier-stokes-in-the-browser.svg" alt="" loading="lazy" width="1200" height="480"></a>
+  <div class="card-body">
+    <div class="meta"><span class="pill" style="--c:#2c6b3c">Tools and computing</span><span class="date">Oct 26, 2026</span></div>
+    <h3><a href="../posts/2026-10-26-navier-stokes-in-the-browser.html">Three-dimensional fluid flow, solved live in a web browser</a></h3>
+    <p>A web page by Carlos Co solves the three-dimensional Navier-Stokes equations live in a phone or computer browser, with two numerical methods side by side. It can serve as a live demonstration in a fluid mechanics lecture.</p>
+  </div>
+</article><article class="card" data-topic="tools" data-search="marimo notebooks, with free graphics-processor computing on molab marimo is a python notebook that recalculates dependent cells automatically, as a spreadsheet does, and molab hosts marimo notebooks free of charge on a powerful graphics processor. tools and computing che4061 carlos co">
+  <a class="cover" href="../posts/2026-10-01-marimo-and-molab.html" tabindex="-1" aria-hidden="true"><img src="../assets/banners/2026-10-01-marimo-and-molab.svg" alt="" loading="lazy" width="1200" height="480"></a>
+  <div class="card-body">
+    <div class="meta"><span class="pill" style="--c:#2c6b3c">Tools and computing</span><span class="date">Oct 1, 2026</span><span class="course">CHE4061</span></div>
+    <h3><a href="../posts/2026-10-01-marimo-and-molab.html">Marimo notebooks, with free graphics-processor computing on Molab</a></h3>
+    <p>Marimo is a Python notebook that recalculates dependent cells automatically, as a spreadsheet does, and Molab hosts Marimo notebooks free of charge on a powerful graphics processor.</p>
+  </div>
+</article><article class="card" data-topic="tools" data-search="muse: building course software with ai agents, free, in a web browser meta&#x27;s muse service runs ai agents on disposable machines in meta&#x27;s cloud, so nothing is installed on your own computer. carlos co built a che4061 absorber app with a single request. tools and computing che4061 carlos co">
+  <a class="cover" href="../posts/2026-09-16-muse-free-ai-agents.html" tabindex="-1" aria-hidden="true"><img src="../assets/banners/2026-09-16-muse-free-ai-agents.svg" alt="" loading="lazy" width="1200" height="480"></a>
+  <div class="card-body">
+    <div class="meta"><span class="pill" style="--c:#2c6b3c">Tools and computing</span><span class="date">Sep 16, 2026</span><span class="course">CHE4061</span></div>
+    <h3><a href="../posts/2026-09-16-muse-free-ai-agents.html">Muse: building course software with AI agents, free, in a web browser</a></h3>
+    <p>Meta&#x27;s Muse service runs AI agents on disposable machines in Meta&#x27;s cloud, so nothing is installed on your own computer. Carlos Co built a CHE4061 absorber app with a single request.</p>
+  </div>
+</article></div></section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>Committee on AI-Enabled Engineering Education, Department of Chemical and Environmental Engineering, University of Cincinnati</p>
+    <p><a href="../contribute.html">Share something</a> · <a href="../feedback.html">Send feedback</a> · <a href="../committee.html">About the committee</a></p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
