@@ -155,3 +155,5 @@ section { margin-top: 40px; }
 .guide-link { display: inline-block; margin-top: 6px; font-size: 14px; font-weight: 600; }
 .prose ol { padding-left: 24px; }
 .prose ol li { margin: 6px 0; }
+.meta .author { font-weight: 600; color: var(--fg); }
+.meta .author::before { content: "by "; font-weight: 400; color: var(--muted); }
