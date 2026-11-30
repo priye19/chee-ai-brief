@@ -26,6 +26,7 @@
   <div class="meta"><span class="pill" style="--c:#2c6b3c">Tools and computing</span><span class="date">Apr 20, 2025</span></div>
   <h1>Bootstrap confidence intervals for small, skewed data, in 13 lines</h1>
   <p class="byline">From Carlos Co</p>
+  
   <div class="prose"><p>The bootstrap estimates a confidence interval by resampling the data many times, without assuming that the data are normally distributed. Carlos Co's 13-line program does this with JAX, Google's AI framework, on a free graphics processor in Google Colab.</p>
 <p>He tested it on samples of 10 values drawn from a skewed (exponential) population. The bootstrap 95% confidence intervals contained the true value 95% of the time, while the classical t-distribution intervals contained it only 89% of the time, so for small, skewed data sets the classical method is less reliable than it claims. The whole test took about 30 seconds. His point is that AI frameworks are useful for ordinary engineering calculations, not only for AI.</p></div>
   <div class="try"><h2>Try this</h2><p>Open the notebook, switch its runtime to the free T4 graphics processor, and consider the method for confidence intervals on small data sets in laboratory courses.</p></div>

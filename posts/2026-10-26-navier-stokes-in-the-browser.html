@@ -26,6 +26,7 @@
   <div class="meta"><span class="pill" style="--c:#2c6b3c">Tools and computing</span><span class="date">Oct 26, 2026</span></div>
   <h1>Three-dimensional fluid flow, solved live in a web browser</h1>
   <p class="byline">From Carlos Co</p>
+  
   <div class="prose"><p>The page simulates a cylinder rotating or orbiting inside a box. The reader can switch between two very different numerical methods, the finite volume method and the lattice Boltzmann method, change the geometry, the rotation rates and the Reynolds number, and watch the flow update. The two methods give matching torque on the cylinder.</p>
 <p>Beside the theory, the page shows the short Python code in which each calculation was first written. That code was then translated into WebGPU, a web standard that lets a page run scientific calculations on a device's graphics processor without NVIDIA's CUDA software, and the WebGPU results were checked against the Python ones. Carlos Co's conclusion is that programming graphics processors is no longer a rare skill.</p></div>
   <div class="try"><h2>Try this</h2><p>Open the page in Safari or Chrome (it does not run in Firefox) and consider it for a fluid mechanics lecture, for example to show that two-dimensional calculations do not capture three-dimensional turbulence.</p></div>
