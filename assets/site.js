@@ -24,3 +24,26 @@ document.querySelectorAll("[data-filter]").forEach(tools => {
   }));
   input.addEventListener("input", apply);
 });
+
+// Search on the home page: opens every topic box that has a matching post and hides the rest.
+document.querySelectorAll("[data-topic-search]").forEach(sec => {
+  const input = sec.querySelector(".topic-search");
+  const boxes = [...sec.querySelectorAll(".topic-box")];
+  const empty = sec.querySelector(".empty");
+  input.addEventListener("input", () => {
+    const q = input.value.trim().toLowerCase();
+    let any = 0;
+    boxes.forEach(box => {
+      let shown = 0;
+      box.querySelectorAll("li").forEach(li => {
+        const ok = !q || li.dataset.search.includes(q);
+        li.hidden = !ok;
+        if (ok) shown++;
+      });
+      box.hidden = q && !shown;
+      box.open = Boolean(q && shown);
+      if (shown) any++;
+    });
+    empty.hidden = any > 0;
+  });
+});
